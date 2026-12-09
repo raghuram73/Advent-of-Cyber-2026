@@ -4,34 +4,36 @@
 ## 📌 Room Information
 - Platform: TryHackMe
 - Event: Advent of Cyber 2026
-- Day: 01
-- Topic: [Topic Name]
-- Difficulty: [Difficulty]
+- Day: 02
+- Topic: Key Under The Mat
+- Difficulty: EASY
 
 ## 🎯 Learning Objectives
-- Objective 1
-- Objective 2
-- Objective 3
+- Understand what makes a password weak or strong.
+- Build a strong password using known best practices.
+- Understand password managers and multi-factor authentication (MFA).
 
 ## 🛠️ Tools Used
-- Tool 1
-- Tool 2
+- Brain
 
 ## 📚 Concepts Learned
-Explain the important cybersecurity concepts
-you learned today.
+Learnt about different attacks like credential stuffing and brute-force.
 
 ## 🔍 Hands-on Experience
-Document what you did during the challenge.
-Include commands and explanations where appropriate.
+Analysed if the passwords were weak or strong and learnt about Multi-Factor Authentication.
 
 ## 🧠 Key Takeaways
-- What did I learn?
-- What challenged me?
-- What would I like to explore further?
+- It is very important to have different passwords for different sites and password manager comes handy for us to safeguard our credentials.
+- Learnt to distinguish between the passwords that can be cracked and the ones which are safe.
+- Will learn more about MFA and Password Managers.
 
 ## 🏁 Conclusion
-A short summary of today's learning experience.
+We must make our passwords long and have them very random so they can't be guessed.
+
+## Flags:
+THM{Ch3ckl1st_B34ts_H4ck3rs}
+THM{Y0ur_P0st5_4r3_Clu35}
+THM{MFA_St0ps_Br34ch3s}
 
 ---
 **Disclaimer:** This write-up is for educational purposes.
